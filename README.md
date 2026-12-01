@@ -39,7 +39,7 @@ Retro Hub is a launcher made for the couch. Your classic games, your streaming a
 
 ## Install
 
-1. Download **[RetroHub-1.9.7.apk](https://github.com/zak-the-gray/retro-hub/raw/main/download/RetroHub-1.9.7.apk)** (about 6.5 MB).
+1. Download the latest release version.
 2. Install it.
    - **On a TV or stick:** use the *Downloader* app, a USB stick plus a file manager, or `adb install RetroHub-1.9.7.apk`.
    - **On a phone:** open the APK and allow installing from that source.
