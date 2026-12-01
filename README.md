@@ -1,7 +1,7 @@
 # RETRO HUB
 ### Classic Games & App Launcher
 
-**Turn any Android TV, TV stick or cheap Android TV box into a retro console and a clean home screen, all in one tiny app.**
+**Turn any Android-based TV, stick or even cheap TV-box into a retro console and a clean home screen, all in one tiny app.**
 
 Retro Hub is a launcher made for the couch. Your classic games, your streaming apps, a web browser and a file manager, all on one screen and all driven by a gamepad or a TV remote. It's light (about 6 MB) and smooth even on old sticks and those square Android boxes. It runs on Android 5.0 and up, on TVs and on phones.
 
