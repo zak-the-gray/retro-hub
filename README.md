@@ -1,4 +1,4 @@
-# RETRO HUB - TV
+# RETRO HUB - TV Launcher
 ### Classic Games & App Launcher
 
 **Turn any Android-based TV, stick or even cheap TV-box into a retro console and a clean home screen, all in one tiny app.**
